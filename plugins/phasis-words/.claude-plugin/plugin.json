@@ -1,0 +1,20 @@
+{
+  "name": "phasis-words",
+  "displayName": "Phasis Words",
+  "version": "0.1.0",
+  "description": "Phasis Words writes in your voice with your saved writing rules, checks drafts, and keeps them private.",
+  "author": {
+    "name": "Phasis",
+    "email": "support@phas.is",
+    "url": "https://phasis.ai"
+  },
+  "homepage": "https://phasis.ai",
+  "repository": "https://github.com/phasis-ai/plugins",
+  "license": "Apache-2.0",
+  "keywords": ["writing", "voice", "rules", "drafts", "authorship"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://phasis.ai/setup",
+  "supportUrl": "https://phasis.ai/support",
+  "privacyPolicyUrl": "https://phasis.ai/privacy",
+  "termsOfServiceUrl": "https://phasis.ai/terms"
+}

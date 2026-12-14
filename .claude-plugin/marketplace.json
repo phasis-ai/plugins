@@ -12,7 +12,14 @@
       "name": "phasis",
       "source": "./plugins/phasis",
       "description": "Phasis gives your AI sourced, dated claims and your team's rules.",
-      "version": "0.2.4",
+      "version": "0.2.6",
+      "category": "productivity"
+    },
+    {
+      "name": "phasis-words",
+      "source": "./plugins/phasis-words",
+      "description": "Phasis Words writes in your voice with your saved writing rules, checks drafts, and keeps them private.",
+      "version": "0.1.0",
       "category": "productivity"
     }
   ]

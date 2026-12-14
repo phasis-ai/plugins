@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "phasis-words": {
+      "type": "http",
+      "url": "https://mcp.phas.is/words"
+    }
+  }
+}

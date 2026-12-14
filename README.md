@@ -12,6 +12,8 @@ You stay in control of what the agent learns. You can see, confirm, update, and 
 
 The Phasis plugin is in [plugins/phasis](plugins/phasis). Its [README](plugins/phasis/README.md) explains what you need, how to connect it to `https://mcp.phas.is/mcp`, what it sends, and where.
 
+For writing-only setups, the lightweight [plugins/phasis-words](plugins/phasis-words) plugin (`0.1.0`) connects to `https://mcp.phas.is/words` with saved writing rules, voice calibration, and Phasis Authorship Check.
+
 For Codex, [codex/AGENTS.md](codex/AGENTS.md) holds the same Core v2 instructions as the plugin hook. [codex/README.md](codex/README.md) explains how to set up Codex CLI sign-in.
 
 ## Support

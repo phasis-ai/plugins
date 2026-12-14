@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.2.6 (2026-12-14)
+
+- New: added `write_in_voice` and `check_writing` guidance to `phasis-rules`, including handing back `write_in_voice` prose verbatim, running Phasis Authorship Check with `authorship_mode`, zero-log checks with `zero_log_only: true`, and reporting abstained or missing results plainly.
+- New: added the standalone `phasis-words` plugin (`0.1.0`) in `plugins/phasis-words` connecting to `https://mcp.phas.is/words` for writing-only workflows.
+- Changed: updated tool counts and lists across `phasis-rules`, `session-start.mjs`, plugin READMEs, and Codex instructions (`13` tools on Claude, Codex, Gemini, Antigravity, and HTTP; `12` on ChatGPT where `run_way` is omitted).
+- Changed: bumped `plugin.json`, `gemini-extension.json`, `.claude-plugin/marketplace.json`, `plugins/phasis/.claude-plugin/plugin.json`, `plugins/phasis/README.md`, `codex/README.md`, and the SessionStart hook user agent to `0.2.6`.
+
+## 0.2.5 (2026-11-29)
+
+- Changed: updated `phasis-rules`, `plugins/phasis/README.md`, `codex/AGENTS.md`, and `codex/README.md` to cover all live Worlds (Creators, Brand Collabs, Creator Posts, Brands, Companies, Launches, Work, Entertainment, Software, Gaming, Places, Regulation, Procurement, Chemicals, and named-only Case Studies via `worlds: ["case studies"]`).
+- Changed: instructed agents to run `search` (`where: "shared"`) before `run_way` to match exact Way IDs and input fields, clarified that OAuth web sessions keep `start` read-only without `take`, and added `artifact` title search (`query`) and full-report paging (`cursor`, `has_more`, `next_cursor`, `content_offset`).
+- Changed: added `feedback` to the live tool list (`11` tools on Claude, Codex, Gemini, Antigravity, and HTTP; `10` on ChatGPT).
+
 ## 0.2.4 (2026-11-28)
 
 - Changed: the `phasis-rules` skill description now leads with when to open the skill: before the first answer in every conversation when Phasis is connected, even when another skill also applies (including research, writing, strategy, and chats that move into the person's work), and immediately when the person states a rule, preference, decision, or correction, even mid-conversation. It clarifies that Phasis is separate from Claude or ChatGPT built-in memory, and that host memory does not cover Phasis.

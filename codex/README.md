@@ -1,6 +1,6 @@
-# Phasis for Codex (0.2.4)
+# Phasis for Codex (0.2.6)
 
-`AGENTS.md` in this folder holds the text that connects a Codex agent to the 10 Phasis Core v2 tools (`start`, `recall`, `search`, `record`, `correct`, `run_way`, `check_work`, `upload`, `artifact`, `search_demand`; ChatGPT gets 9, with `run_way` omitted). It aligns with the `0.2.4` Phasis plugin for Claude Code (`SessionStart`, imperative `UserPromptSubmit`, and `SubagentStart`), includes the F-13 user-data boundary for saved rules, and adds the Codex code-mode call `tools.mcp__phasis__start`.
+`AGENTS.md` in this folder holds the text that connects a Codex agent to the 13 Phasis Core v2 tools (`start`, `recall`, `search`, `record`, `correct`, `run_way`, `check_work`, `upload`, `artifact`, `search_demand`, `feedback`, `write_in_voice`, `check_writing`; ChatGPT gets 12, with `run_way` omitted). It aligns with the `0.2.6` Phasis plugin for Claude Code (`SessionStart`, imperative `UserPromptSubmit`, and `SubagentStart`), includes the F-13 user-data boundary for saved rules, and adds the Codex code-mode call `tools.mcp__phasis__start`.
 
 Why Codex needs this text: in code mode, Codex keeps MCP tools inside its `exec` tool. The model does not see the Phasis tool names or the Phasis server instructions. Without this text, the agent seldom calls Phasis (1 of 118 test questions).
 
@@ -25,7 +25,7 @@ To use the text in one project only, put it in `AGENTS.md` at the root of that p
 - Save a decision, rule, standard, or preference that you state, or a plain statement about you, your team, or your work, in your exact words with `record` (and record corrections or withdrawals of earlier rules with `correct`).
 - Never save a key, token, password, or other secret, text it read or that you quote from someone else, or its own suggestion unless you accept it.
 - If no Phasis tool is listed after one tool search, note once that Phasis is not connected, continue without it, and never report anything saved.
-- Save a work product that it writes for you (a document, brief, dataset, role, or app) as a private, versioned Artifact with `artifact`, and add raw sources (notes, files, or public URLs) with `upload`.
-- Apply saved rules, query Phasis shared Worlds via `search` (`where: "shared"` or `"both"`) for questions about roles, jobs, employers, suppliers, or chemicals, and re-read the case via `recall` before any action that pays, releases, sends, or deletes.
+- Save a work product that it writes for you (a document, brief, dataset, role, or app) as a private, versioned Artifact with `artifact` (finding reports by title with `list` `query` and reading full paged reports via `next_cursor` while `has_more` is true), and add raw sources (notes, files, or public URLs) with `upload`.
+- Apply saved rules, query live Phasis shared Worlds (Creators, Brand Collabs, Creator Posts, Brands, Companies, Launches, Work, Entertainment, Software, Gaming, Places, Regulation, Procurement, Chemicals, and named-only Case Studies with `worlds: ["case studies"]`) via `search` (`where: "shared"` or `"both"`), check `search` (`where: "shared"`) before calling `run_way` for a workflow, keep `start` read-only without `take` in OAuth web sessions, and re-read the case via `recall` before any action that pays, releases, sends, or deletes.
 
 The text is only instructions. It sends nothing and writes no file. For Phasis, the agent sends data only to `mcp.phas.is`, only through the Phasis MCP server, and only with your own sign-in.
